@@ -1,7 +1,7 @@
 # Setup
 1. Download [VSCode](https://code.visualstudio.com/)
 
-2. Download the [template code](https://github.com/namwkim/cs179-coding-lab/archive/master.zip)
+2. Download the [template code](https://github.com/harvard-cs179/coding-lab1/archive/master.zip)
 
 3. Open the code folder using VSCode
 
@@ -13,7 +13,7 @@
 ![Go Live!](https://github.com/ritwickdey/vscode-live-server/raw/master/images/Screenshot/vscode-live-server-statusbar-3.jpg)
 
 6. You will see the following page in your browser:
-![](https://github.com/namwkim/cs179-coding-lab/wiki/img/initial_page.png)
+![](https://github.com/harvard-cs179/coding-lab1/wiki/img/initial_page.png)
 
 # Template Code
 The template code has the following structure:
@@ -118,7 +118,7 @@ Similarly, add a new comment for the new post.
 ### TODO 3
 Print the data using [`console.log`](https://developer.mozilla.org/en-US/docs/Web/API/Console/log). You can see the printed data using the Web Console. To open the Web Console using Chrome, 1) right-click on a web page, 2) click 'inspect' in the context menu, and 3) click 'Console' tab at the top tool bar as below:
 
-![](https://github.com/namwkim/cs179-coding-lab/wiki/img/console.png)
+![](https://github.com/harvard-cs179/coding-lab1/wiki/img/console.png)
 
 ### TODO 4-6
 In order to dynamically render posts and comments as HTMLs, here are two functions that generate HTML texts for posts and comments using a [template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) (ES6).
